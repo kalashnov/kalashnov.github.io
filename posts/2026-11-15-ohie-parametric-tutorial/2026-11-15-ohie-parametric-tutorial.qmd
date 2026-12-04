@@ -6,7 +6,8 @@ bibliography: references.bib
 
 
 In this tutorial, we demonstrate the method from
-[Treatment Allocation under Uncertain Costs](https://arxiv.org/abs/2103.11066) on the
+[Treatment Allocation under Uncertain Costs](https://doi.org/10.1080/07350015.2026.2724957)
+(*Journal of Business & Economic Statistics*, 2026; [arXiv version](https://arxiv.org/abs/2103.11066)) on the
 [Oregon Health Insurance Experiment](https://www.nber.org/programs-projects/projects-and-centers/oregon-health-insurance-experiment) (OHIE).
 In 2008 Oregon allocated Medicaid by lottery. Medicaid improves self-reported health, but it also costs money:
 people who get it take more prescription medications, and how many more varies from person to person.
@@ -181,4 +182,3 @@ p2 <- ggplot(band, aes(budget, delta)) +
   labs(x = "Budget: prescribed medications per patient", y = "Gain over random targeting")
 interactive(p2)
 ```
-

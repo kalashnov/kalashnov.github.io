@@ -1,3 +1,31 @@
+- key: W584E9VL
+  title: Treatment Allocation under Uncertain Costs
+  url: https://doi.org/10.1080/07350015.2026.2724957
+  coauthors:
+  - name: Evan Munro
+    url: https://www.evanmunro.ca/
+  - name: Hao Sun
+  - name: Shuyang Du
+  - name: Stefan Wager
+    url: https://web.stanford.edu/~swager/
+  venue: Journal of Business & Economic Statistics
+  year: 2026
+  status: published
+  field: Econometric methods
+  selected: false
+  summary: Who to treat when treatment costs are uncertain — rank people by a learned benefit-to-cost priority score.
+  abstract: We consider the problem of learning how to optimally allocate treatments whose cost is uncertain and can vary with pre-treatment covariates. This setting may arise in medicine if we need to prioritize access to a scarce resource that different patients would use for different amounts of time, or in marketing if we want to target discounts whose cost to the company depends on how much the discounts are used. Here, we show that the optimal treatment allocation rule under budget constraints is a thresholding rule based on priority scores (those with a higher score are treated first), and we propose a number of practical methods for learning these priority scores using data from a randomized trial. Our formal results leverage a statistical connection between our problem and that of learning heterogeneous treatment effects under endogeneity using an instrumental variable. We find our method to perform well in a number of empirical evaluations.
+  preview: W584E9VL.png
+  links:
+  - label: published version
+    url: https://doi.org/10.1080/07350015.2026.2724957
+  - label: arxiv
+    url: https://arxiv.org/abs/2103.11066
+  - label: tutorial
+    url: /posts/2026-11-15-ohie-parametric-tutorial/
+  scholar:
+    id: UeHWp8X0CEIC
+    citations: 43
 - key: FQRPW2V8
   title: Poisson Regression under Heterogeneous Treatment Effects
   coauthors:
@@ -42,32 +70,6 @@
   abstract: 'Holmström (1982) shows that a collective penalty, imposed on the whole team when output is low, can sustain the efficient equilibrium in moral hazard in teams. Because output is noisy, the penalty is also paid on the equilibrium path, so standard theory prescribes the smallest penalty that makes the efficient outcome an equilibrium. Yet experiments show that coordination on an efficient equilibrium is fragile when a safer equilibrium coexists (Van Huyck et al., 1990; Cooper et al., 1990). A larger penalty makes the efficient equilibrium more robust to this strategic uncertainty but wastes more surplus. This creates a robustness–efficiency trade-off. We study this trade-off in a laboratory experiment. Starting from a Prisoner''s Dilemma with no penalty, we add penalties of varying size. We show that the main predictor of cooperation is p-dominance: cooperation is p-dominant if it is a best response whenever the partner cooperates with probability at least p, so a lower p means a more robust equilibrium. Cooperation increases when the efficient equilibrium appears and keeps rising as p falls. Holding p fixed, the size of the penalty has no predictive power. Designers resolving the trade-off should therefore target p-dominance, not the mere existence of the equilibrium.'
   preview: 7G23PB4Z.png
   links: []
-- key: W584E9VL
-  title: Treatment Allocation under Uncertain Costs
-  url: https://arxiv.org/abs/2103.11066
-  coauthors:
-  - name: Evan Munro
-    url: https://www.evanmunro.ca/
-  - name: Hao Sun
-  - name: Shuyang Du
-  - name: Stefan Wager
-    url: https://web.stanford.edu/~swager/
-  venue: Journal of Business & Economic Statistics, forthcoming
-  year: 2026
-  status: published
-  field: Econometric methods
-  selected: false
-  summary: Who to treat when treatment costs are uncertain — rank people by a learned benefit-to-cost priority score.
-  abstract: We consider the problem of learning how to optimally allocate treatments whose cost is uncertain and can vary with pre-treatment covariates. This setting may arise in medicine if we need to prioritize access to a scarce resource that different patients would use for different amounts of time, or in marketing if we want to target discounts whose cost to the company depends on how much the discounts are used. Here, we show that the optimal treatment allocation rule under budget constraints is a thresholding rule based on priority scores (those with a higher score are treated first), and we propose a number of practical methods for learning these priority scores using data from a randomized trial. Our formal results leverage a statistical connection between our problem and that of learning heterogeneous treatment effects under endogeneity using an instrumental variable. We find our method to perform well in a number of empirical evaluations.
-  preview: W584E9VL.png
-  links:
-  - label: arxiv
-    url: https://arxiv.org/abs/2103.11066
-  - label: tutorial
-    url: /posts/2026-11-15-ohie-parametric-tutorial/
-  scholar:
-    id: UeHWp8X0CEIC
-    citations: 43
 - key: JK2XHCMJ
   title: The effect of the removal of regional anti-COVID restrictive measures on the dynamics of applications for unemployment benefits in Russia
   url: https://populationandeconomics.pensoft.net/article/90445/

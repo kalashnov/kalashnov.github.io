@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-be8ece8f1b35b6b6b898b217110d6ca3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-35b22f053414c7d5a25bd2806a886ec2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-be8ece8f1b35b6b6b898b217110d6ca3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-fb50119ae7253a262f70ea596bf8457a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-3da5a41cdd4f4c5ecbecd92cb8b0cc4a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-fb50119ae7253a262f70ea596bf8457a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -171,9 +171,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-key','listing-title','listing-coauthors','listing-venue','listing-year','listing-status','listing-field','listing-selected','listing-summary','listing-abstract','listing-preview','listing-links','listing-url','listing-scholar',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-key','listing-title','listing-url','listing-coauthors','listing-venue','listing-year','listing-status','listing-field','listing-selected','listing-summary','listing-abstract','listing-preview','listing-links','listing-scholar',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-key","listing-title","listing-coauthors","listing-venue","listing-year","listing-status","listing-field","listing-selected","listing-summary","listing-abstract","listing-preview","listing-links","listing-url","listing-scholar"],
+      searchColumns: ["listing-key","listing-title","listing-url","listing-coauthors","listing-venue","listing-year","listing-status","listing-field","listing-selected","listing-summary","listing-abstract","listing-preview","listing-links","listing-scholar"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -534,12 +534,12 @@ window.Quarto = {
 
 <div class="paper" id="W584E9VL">
   <div class="paper-text">
-    <div class="title"><a href="https://arxiv.org/abs/2103.11066">Treatment Allocation under Uncertain Costs</a></div>
-    <div class="meta">with <a href="https://www.evanmunro.ca/">Evan Munro</a>, Hao Sun, Shuyang Du, and <a href="https://web.stanford.edu/~swager/">Stefan Wager</a> · <em>Journal of Business &amp; Economic Statistics</em>, forthcoming · 2026</div>
+    <div class="title"><a href="https://doi.org/10.1080/07350015.2026.2724957">Treatment Allocation under Uncertain Costs</a></div>
+    <div class="meta">with <a href="https://www.evanmunro.ca/">Evan Munro</a>, Hao Sun, Shuyang Du, and <a href="https://web.stanford.edu/~swager/">Stefan Wager</a> · <em>Journal of Business &amp; Economic Statistics</em> · 2026</div>
     <div class="summary">Who to treat when treatment costs are uncertain — rank people by a learned benefit-to-cost priority score.</div>
     <div class="links">
       <button type="button" class="abstract-toggle" onclick="this.closest('.paper').querySelector('.abstract').toggleAttribute('hidden')">abstract</button>
-      <a href="https://arxiv.org/abs/2103.11066">arxiv</a><a href="./posts/2026-11-15-ohie-parametric-tutorial/">tutorial</a>
+      <a href="https://doi.org/10.1080/07350015.2026.2724957">published version</a><a href="https://arxiv.org/abs/2103.11066">arxiv</a><a href="./posts/2026-11-15-ohie-parametric-tutorial/">tutorial</a>
       <a class="scholar-badge" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=cyGQzsIAAAAJ&amp;citation_for_view=cyGQzsIAAAAJ:UeHWp8X0CEIC" aria-label="Google Scholar citations"><img src="https://img.shields.io/badge/scholar-43-4285F4?logo=googlescholar&amp;labelColor=beige" alt="43 Google Scholar citations"></a>
     </div>
     <div class="abstract" hidden=""><p>We consider the problem of learning how to optimally allocate treatments whose cost is uncertain and can vary with pre-treatment covariates. This setting may arise in medicine if we need to prioritize access to a scarce resource that different patients would use for different amounts of time, or in marketing if we want to target discounts whose cost to the company depends on how much the discounts are used. Here, we show that the optimal treatment allocation rule under budget constraints is a thresholding rule based on priority scores (those with a higher score are treated first), and we propose a number of practical methods for learning these priority scores using data from a randomized trial. Our formal results leverage a statistical connection between our problem and that of learning heterogeneous treatment effects under endogeneity using an instrumental variable. We find our method to perform well in a number of empirical evaluations.</p></div>
@@ -623,6 +623,21 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="econometric-methods">Econometric methods</h2>
 <div id="listing-econometric-methods" class="quarto-listing quarto-listing-container-custom">
 
+<div class="paper" id="W584E9VL">
+  <div class="paper-text">
+    <div class="title"><a href="https://doi.org/10.1080/07350015.2026.2724957">Treatment Allocation under Uncertain Costs</a></div>
+    <div class="meta">with <a href="https://www.evanmunro.ca/">Evan Munro</a>, Hao Sun, Shuyang Du, and <a href="https://web.stanford.edu/~swager/">Stefan Wager</a> · <em>Journal of Business &amp; Economic Statistics</em> · 2026</div>
+    <div class="summary">Who to treat when treatment costs are uncertain — rank people by a learned benefit-to-cost priority score.</div>
+    <div class="links">
+      <button type="button" class="abstract-toggle" onclick="this.closest('.paper').querySelector('.abstract').toggleAttribute('hidden')">abstract</button>
+      <a href="https://doi.org/10.1080/07350015.2026.2724957">published version</a><a href="https://arxiv.org/abs/2103.11066">arxiv</a><a href="./posts/2026-11-15-ohie-parametric-tutorial/">tutorial</a>
+      <a class="scholar-badge" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=cyGQzsIAAAAJ&amp;citation_for_view=cyGQzsIAAAAJ:UeHWp8X0CEIC" aria-label="Google Scholar citations"><img src="https://img.shields.io/badge/scholar-43-4285F4?logo=googlescholar&amp;labelColor=beige" alt="43 Google Scholar citations"></a>
+    </div>
+    <div class="abstract" hidden=""><p>We consider the problem of learning how to optimally allocate treatments whose cost is uncertain and can vary with pre-treatment covariates. This setting may arise in medicine if we need to prioritize access to a scarce resource that different patients would use for different amounts of time, or in marketing if we want to target discounts whose cost to the company depends on how much the discounts are used. Here, we show that the optimal treatment allocation rule under budget constraints is a thresholding rule based on priority scores (those with a higher score are treated first), and we propose a number of practical methods for learning these priority scores using data from a randomized trial. Our formal results leverage a statistical connection between our problem and that of learning heterogeneous treatment effects under endogeneity using an instrumental variable. We find our method to perform well in a number of empirical evaluations.</p></div>
+  </div>
+  <figure class="paper-preview figure"><img src="./images/previews/W584E9VL.png" alt="Treatment Allocation under Uncertain Costs" data-zoomable="" class="figure-img"></figure>
+</div>
+
 <div class="paper" id="FQRPW2V8">
   <div class="paper-text">
     <div class="title">Poisson Regression under Heterogeneous Treatment Effects</div>
@@ -636,21 +651,6 @@ window.Quarto = {
     <div class="abstract" hidden=""><p>Log-linear regression aggregates multiplicative individual effects from both large and small subjects with equal weights. However, a policy evaluation study is interested in a ratio of the means rather than mean of the ratios, which is to give weights proportional to the subject sizes. In the spirit of Angrist (1998) result for linear regression, we show that Poisson regression on treatment and controls estimates a ratio of weighted means. We also show that this estimand is the easiest to estimate, in the sense of carrying the most information about a common shift in effects. Finally, we refit 112 log-like published estimates from top-five journals, and compare them to a Poisson regression.</p></div>
   </div>
   <figure class="paper-preview figure"><img src="./images/previews/FQRPW2V8.png" alt="Poisson Regression under Heterogeneous Treatment Effects" data-zoomable="" class="figure-img"></figure>
-</div>
-
-<div class="paper" id="W584E9VL">
-  <div class="paper-text">
-    <div class="title"><a href="https://arxiv.org/abs/2103.11066">Treatment Allocation under Uncertain Costs</a></div>
-    <div class="meta">with <a href="https://www.evanmunro.ca/">Evan Munro</a>, Hao Sun, Shuyang Du, and <a href="https://web.stanford.edu/~swager/">Stefan Wager</a> · <em>Journal of Business &amp; Economic Statistics</em>, forthcoming · 2026</div>
-    <div class="summary">Who to treat when treatment costs are uncertain — rank people by a learned benefit-to-cost priority score.</div>
-    <div class="links">
-      <button type="button" class="abstract-toggle" onclick="this.closest('.paper').querySelector('.abstract').toggleAttribute('hidden')">abstract</button>
-      <a href="https://arxiv.org/abs/2103.11066">arxiv</a><a href="./posts/2026-11-15-ohie-parametric-tutorial/">tutorial</a>
-      <a class="scholar-badge" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=cyGQzsIAAAAJ&amp;citation_for_view=cyGQzsIAAAAJ:UeHWp8X0CEIC" aria-label="Google Scholar citations"><img src="https://img.shields.io/badge/scholar-43-4285F4?logo=googlescholar&amp;labelColor=beige" alt="43 Google Scholar citations"></a>
-    </div>
-    <div class="abstract" hidden=""><p>We consider the problem of learning how to optimally allocate treatments whose cost is uncertain and can vary with pre-treatment covariates. This setting may arise in medicine if we need to prioritize access to a scarce resource that different patients would use for different amounts of time, or in marketing if we want to target discounts whose cost to the company depends on how much the discounts are used. Here, we show that the optimal treatment allocation rule under budget constraints is a thresholding rule based on priority scores (those with a higher score are treated first), and we propose a number of practical methods for learning these priority scores using data from a randomized trial. Our formal results leverage a statistical connection between our problem and that of learning heterogeneous treatment effects under endogeneity using an instrumental variable. We find our method to perform well in a number of empirical evaluations.</p></div>
-  </div>
-  <figure class="paper-preview figure"><img src="./images/previews/W584E9VL.png" alt="Treatment Allocation under Uncertain Costs" data-zoomable="" class="figure-img"></figure>
 </div>
 
 <div class="listing-no-matching d-none">No matching items</div>
